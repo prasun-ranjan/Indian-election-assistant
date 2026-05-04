@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Election Assistant</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-check-to-slot"></i> Election Assistant
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#timeline">Process Timeline</a></li>
+                <li><a href="#flashcards">Key Terms</a></li>
+                <li><a href="#quiz">Test Knowledge</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Understanding the <br><span class="highlight">Indian Election System</span></h1>
+            <p>Your interactive guide to the world's largest democratic exercise. Explore the steps, learn the terminology, and test your knowledge.</p>
+            <div class="hero-buttons">
+                <a href="#timeline" class="btn btn-primary">Start Learning</a>
+                <a href="#quiz" class="btn btn-secondary">Take the Quiz</a>
+            </div>
+        </div>
+        <div class="hero-graphic">
+            <!-- SVG Illustration of a voting box/process -->
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#FF9933" d="M38.8,-63.3C52.7,-58.5,68.2,-52.1,76.5,-40.4C84.8,-28.7,85.8,-11.7,80.1,2.8C74.3,17.4,61.8,29.4,50.7,40.1C39.6,50.8,29.9,60.2,17.3,66.1C4.7,72.1,-10.8,74.5,-25.1,71.2C-39.4,67.8,-52.5,58.7,-60.8,46.4C-69.1,34.1,-72.6,18.6,-73.4,3.2C-74.2,-12.2,-72.3,-27.5,-63.9,-39.3C-55.5,-51.1,-40.6,-59.4,-26.8,-64.1C-13,-68.8,1.7,-69.9,15.7,-68.3C29.7,-66.7,43.7,-60.4,38.8,-63.3Z" transform="translate(100 100)" />
+                <path fill="#FFFFFF" d="M48.2,-56.3C61.1,-46.8,69.1,-29.6,69.5,-12.5C69.9,4.6,62.7,21.6,52.2,36.5C41.7,51.4,27.9,64.2,11.3,69.1C-5.3,74,-24.8,71.1,-40.6,60.3C-56.4,49.5,-68.5,30.8,-71.4,11.3C-74.3,-8.2,-68,-28.5,-55,-40.5C-42,-52.5,-22.3,-56.2,-2.7,-53C16.9,-49.8,35.3,-65.8,48.2,-56.3Z" transform="translate(100 100) scale(0.9)" opacity="0.5"/>
+                <path fill="#138808" d="M43.5,-59.9C56.6,-49.6,67.7,-37.2,74,-22C80.3,-6.8,81.8,11.2,75.4,26.7C69,42.2,54.7,55.2,38.9,62.6C23.1,70,5.8,71.8,-10.1,68.9C-26,66,-40.5,58.4,-52.1,47C-63.7,35.6,-72.4,20.4,-75,4.3C-77.6,-11.8,-74.1,-28.8,-64,-41.8C-53.9,-54.8,-37.2,-63.8,-21.5,-68.1C-5.8,-72.4,8.9,-72,21.5,-68C34.1,-64,45.6,-56.4,43.5,-59.9Z" transform="translate(100 100) scale(0.8)" opacity="0.3"/>
+                 <text x="100" y="115" font-family="Inter" font-size="40" font-weight="bold" fill="#333" text-anchor="middle">VOTE</text>
+            </svg>
+        </div>
+    </header>
+
+    <section id="timeline" class="section">
+        <h2 class="section-title">The Election Process Timeline</h2>
+        <p class="section-subtitle">Follow the steps from preparation to government formation.</p>
+        
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            <div id="timeline-events" class="timeline-events">
+                <!-- Timeline items will be injected here by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <section id="flashcards" class="section bg-light">
+        <h2 class="section-title">Key Terminology</h2>
+        <p class="section-subtitle">Click on a card to reveal its meaning.</p>
+        
+        <div id="flashcard-grid" class="flashcard-grid">
+            <!-- Flashcards will be injected here by app.js -->
+        </div>
+    </section>
+
+    <section id="quiz" class="section">
+        <h2 class="section-title">Test Your Knowledge</h2>
+        <p class="section-subtitle">Ready to see what you've learned? Take our interactive quiz.</p>
+        
+        <div class="quiz-container">
+            <div id="quiz-start" class="quiz-card text-center">
+                <h3>General Election Quiz</h3>
+                <p>10 questions covering timelines, roles, and terminology.</p>
+                <button id="start-quiz-btn" class="btn btn-primary mt-4">Start Quiz</button>
+            </div>
+
+            <div id="quiz-active" class="quiz-card hidden">
+                <div class="quiz-header">
+                    <span id="question-progress">Question 1/10</span>
+                    <span id="score-display">Score: 0</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill" style="width: 10%;"></div>
+                </div>
+                <h3 id="question-text" class="question-text">Question text goes here?</h3>
+                <div id="options-container" class="options-container">
+                    <!-- Options injected here -->
+                </div>
+            </div>
+
+            <div id="quiz-result" class="quiz-card text-center hidden">
+                <h3>Quiz Complete!</h3>
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="total">/ 10</span>
+                </div>
+                <p id="result-message" class="mt-4">Good effort!</p>
+                <button id="restart-quiz-btn" class="btn btn-secondary mt-4">Try Again</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Indian Election Assistant. Created for educational purposes.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

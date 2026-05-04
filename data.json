@@ -1,0 +1,98 @@
+{
+  "timelineData": [
+    {
+      "step": "Phase 1",
+      "title": "Delimitation & Electoral Rolls",
+      "desc": "Constituencies are marked to ensure equal representation. The Election Commission updates the voter list, registering eligible citizens aged 18 and above."
+    },
+    {
+      "step": "Phase 2",
+      "title": "Announcement & Notification",
+      "desc": "The Election Commission announces dates. The Model Code of Conduct comes into force immediately to ensure fair play. Formal notification is issued by the President/Governor."
+    },
+    {
+      "step": "Phase 3",
+      "title": "Nomination of Candidates",
+      "desc": "Candidates file their nomination papers. These are scrutinized by the Returning Officer. Candidates are also given a window to withdraw their nomination."
+    },
+    {
+      "step": "Phase 4",
+      "title": "Campaigning",
+      "desc": "Political parties release manifestos and campaign. This phase ends exactly 48 hours before polling begins, known as the 'period of silence'."
+    },
+    {
+      "step": "Phase 5",
+      "title": "Polling Day",
+      "desc": "Citizens cast their votes using Electronic Voting Machines (EVMs). A VVPAT slip allows voters to verify their vote."
+    },
+    {
+      "step": "Phase 6",
+      "title": "Counting of Votes",
+      "desc": "EVMs are secured and opened on a scheduled day. Votes are counted under the supervision of Returning Officers and observers."
+    },
+    {
+      "step": "Phase 7",
+      "title": "Declaration & Government Formation",
+      "desc": "Results are declared. The party or coalition with the majority of seats is invited by the President/Governor to form the new government."
+    }
+  ],
+  "flashcardData": [
+    {
+      "term": "EVM",
+      "icon": "fa-calculator",
+      "definition": "Electronic Voting Machine. Used in Indian elections since 1999 to replace paper ballots, making voting and counting faster and more secure."
+    },
+    {
+      "term": "VVPAT",
+      "icon": "fa-receipt",
+      "definition": "Voter Verifiable Paper Audit Trail. An independent verification system for EVMs that allows voters to verify that their vote was cast correctly."
+    },
+    {
+      "term": "ECI",
+      "icon": "fa-building-columns",
+      "definition": "Election Commission of India. The autonomous constitutional authority responsible for administering election processes in India at national, state, and district levels."
+    },
+    {
+      "term": "Model Code of Conduct",
+      "icon": "fa-scale-balanced",
+      "definition": "A set of guidelines issued by the ECI for the conduct of political parties and candidates to ensure free and fair elections."
+    },
+    {
+      "term": "Returning Officer",
+      "icon": "fa-user-tie",
+      "definition": "The statutory authority appointed by the ECI to oversee the conduct of elections in a specific constituency, from nomination to counting."
+    },
+    {
+      "term": "NOTA",
+      "icon": "fa-ban",
+      "definition": "None Of The Above. A ballot option that allows voters to officially register a vote of rejection for all contesting candidates."
+    }
+  ],
+  "quizData": [
+    {
+      "question": "What is the minimum voting age for a citizen in India?",
+      "options": ["16 Years", "18 Years", "21 Years", "25 Years"],
+      "answer": 1
+    },
+    {
+      "question": "Which body is responsible for conducting elections to the Lok Sabha and State Legislative Assemblies?",
+      "options": ["Supreme Court of India", "Parliament of India", "Election Commission of India", "NITI Aayog"],
+      "answer": 2
+    },
+    {
+      "question": "What does VVPAT stand for?",
+      "options": ["Voter Verifiable Paper Audit Trail", "Voting Verification Process And Track", "Voter Validation Print Audit Tool", "Visual Voting Paper Audit Trail"],
+      "answer": 0
+    },
+    {
+      "question": "When does the Model Code of Conduct come into effect?",
+      "options": ["Immediately after the election results are announced", "As soon as the election schedule is announced by the ECI", "One month before the polling day", "On the day of polling"],
+      "answer": 1
+    },
+    {
+      "question": "What happens 48 hours before the end of polling?",
+      "options": ["Nomination filing begins", "Campaigning must stop (Period of Silence)", "Counting of votes begins", "The Model Code of Conduct is lifted"],
+      "answer": 1
+    }
+  ]
+}
